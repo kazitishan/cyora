@@ -13,7 +13,7 @@ export async function signInWithGoogle() {
     },
   })
 
-  if (error) redirect('/error')
+  if (error) redirect('/login?error=oauth_failed')
   if (data.url) redirect(data.url)
 }
 
